@@ -1,0 +1,24 @@
+inventory_node:
+  ros__parameters:
+    camera_names: "primary_camera,secondary_camera"
+    detector_mode: "shared"
+    detection_fps: 10.0
+    sync_queue_size: 100
+    sync_max_delay: 0.3
+    heartbeat_interval_sec: 1.0
+
+    debug_save_kfs: false
+    debug_save_counter_artifacts: false
+    debug_output_dir: "/tmp/pallet_vision_v2"
+
+    # If empty, inventory_node resolves it to ../cencosud-counter-vision/config/counter_default.yaml
+    counter_config_path: ""
+
+    # If empty, inventory_node uses model path from cencosud-counter-vision/config/settings.py
+    detector_model_path: ""
+    detector_confidence: -1.0
+
+    # If empty, inventory_node uses picking_type from cencosud-counter-vision/config/settings.py
+    picking_type: ""
+
+    counter_device: "auto"
